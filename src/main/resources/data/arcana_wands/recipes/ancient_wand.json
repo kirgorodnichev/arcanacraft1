@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "DWD",
+    " A "
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "D": {
+      "item": "arcana_wands:magic_dust"
+    },
+    "W": {
+      "item": "arcana_wands:enhanced_wand"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    }
+  },
+  "result": {
+    "item": "arcana_wands:ancient_wand"
+  }
+}

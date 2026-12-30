@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="arcana_wands"
+version="${mod_version}"
+displayName="${mod_name}"
+description='''Vanilla-style magic wands and spells for Minecraft Forge 1.20.1.'''
+[[dependencies.arcana_wands]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.arcana_wands]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

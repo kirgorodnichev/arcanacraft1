@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DWD",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "arcana_wands:magic_dust"
+    },
+    "W": {
+      "item": "arcana_wands:wand"
+    },
+    "S": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "arcana_wands:enhanced_wand"
+  }
+}

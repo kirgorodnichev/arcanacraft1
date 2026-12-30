@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  D",
+    " S ",
+    "S  "
+  ],
+  "key": {
+    "D": {
+      "item": "arcana_wands:magic_dust"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "arcana_wands:wand"
+  }
+}

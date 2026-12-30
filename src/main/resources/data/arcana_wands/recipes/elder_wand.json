@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NEN",
+    "DWD",
+    "AQA"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "E": {
+      "item": "minecraft:dragon_breath"
+    },
+    "D": {
+      "item": "arcana_wands:magic_dust"
+    },
+    "W": {
+      "item": "arcana_wands:ancient_wand"
+    },
+    "A": {
+      "item": "minecraft:ancient_debris"
+    },
+    "Q": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "item": "arcana_wands:elder_wand"
+  }
+}
